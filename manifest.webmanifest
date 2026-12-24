@@ -1,0 +1,23 @@
+{
+  "name": "My Gym Book",
+  "short_name": "My Gym Book",
+  "description": "Log lifts, track progress, supplements, body weight and training volume.",
+  "id": "./",
+  "start_url": "./#log",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#111317",
+  "theme_color": "#111317",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Book", "url": "./#book" },
+    { "name": "Calories", "url": "./#calories" },
+    { "name": "Supplements", "url": "./#supplements" },
+    { "name": "Mental health check-in", "url": "./#mental" }
+  ]
+}
